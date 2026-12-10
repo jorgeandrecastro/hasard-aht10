@@ -1,4 +1,4 @@
-//! [`DelayNs`](embedded_hal_async::delay::DelayNs) backed by the selected
+//! [`DelayNs`] backed by the selected
 //! time backend.
 
 use embedded_hal_async::delay::DelayNs;
