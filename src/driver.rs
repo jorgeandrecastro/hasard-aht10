@@ -12,7 +12,7 @@ use crate::status::Status;
 /// Async AHT10 driver.
 ///
 /// Generic over an [`I2c`] bus and a [`DelayNs`] provider. With a time
-/// backend feature enabled, [`Aht10::new_with_timer`] needs no delay argument.
+/// backend feature enabled, `Aht10::new_with_timer` needs no delay argument.
 #[derive(Debug)]
 pub struct Aht10<I2C, D> {
     i2c: I2C,
