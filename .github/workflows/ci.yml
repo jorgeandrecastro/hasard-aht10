@@ -22,6 +22,8 @@ jobs:
       - run: cargo clippy --no-default-features --all-targets -- -D warnings
       - run: cargo test --no-default-features
       - run: cargo doc --no-default-features --no-deps
+      - run: cargo doc --no-deps --features defmt
+      - run: cargo doc --no-default-features --features arm,defmt --no-deps
 
   riscv:
     name: RISC-V (hasard-time)
